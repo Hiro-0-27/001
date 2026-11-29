@@ -46,7 +46,3 @@ O sistema utiliza SQLite para armazenar os registros dos alunos.
 
 O arquivo `escola.db` será criado automaticamente na mesma pasta de `main.py`.
 Os dados permanecem salvos nesse arquivo mesmo depois que o programa é encerrado.
-
-## Observação para o GitHub
-
-O arquivo do banco (`escola.db`) é criado durante a execução e não precisa ser enviado ao repositório. O código-fonte e este README devem ser enviados.
