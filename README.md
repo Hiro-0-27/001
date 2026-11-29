@@ -7,10 +7,10 @@ O sistema utiliza SQLite para armazenar os registros dos alunos.
 
 | Nome completo | Matrícula |
 |---|---|
-| Diogo César Oliveira Gomes da Silva | 01880286 |
-| Aloísio Diogo Nascimento Lessa | 01887392 |
-| José Gabriel da Silva | 01877586 |
-| Arthur do Nascimento Ramos | 01940082 |
+| Diogo César Oliveira Gomes da Silva |  |
+| Aloísio Diogo Nascimento Lessa |  |
+| José Gabriel da Silva |  |
+| Arthur do Nascimento Ramos |  |
 
 ## Tecnologias utilizadas
 
